@@ -11,3 +11,7 @@
 The author describes an assistant built around WorkBuddy, Futu MCP, and Hy4 preview, with setup, tool roles, and limitations. It combines the author's analysis with public documentation; do not treat every described step as an independently verified live test.
 
 The linked original is the source for full instructions, code, data, and licensing. No creator code, images, or reports are copied into this library.
+
+## Try WorkBuddy
+
+[Get WorkBuddy on Tencent Cloud International](https://www.tencentcloud.com/act/pro/workbuddy?fromSource=intl.26046167.26046167.26046167&utm_medium=social&utm_id=intl.26046167.26046167.26046167)

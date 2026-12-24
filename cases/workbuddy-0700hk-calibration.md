@@ -11,3 +11,7 @@
 The author pulls unadjusted and forward-adjusted 0700.HK daily bars through WorkBuddy and a Futu/moomoo connector, then feeds the series into an option-pricing engine. The data adjustment check shows why the input basis matters. Reproduce the data and engine run before citing the reported pricing figures as verified.
 
 The linked original is the source for full instructions, code, data, and licensing. No creator code, images, or reports are copied into this library.
+
+## Try WorkBuddy
+
+[Get WorkBuddy on Tencent Cloud International](https://www.tencentcloud.com/act/pro/workbuddy?fromSource=intl.26046164.26046164.26046164&utm_medium=social&utm_id=intl.26046164.26046164.26046164)
