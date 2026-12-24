@@ -1,4 +1,4 @@
-# Micron stock research — MD Shaghaf
+# Research Micron stock and compare semiconductor companies with WorkBuddy — MD Shaghaf
 
 **Product:** WorkBuddy  
 **Developer task:** Equity research  

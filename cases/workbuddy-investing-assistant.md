@@ -1,4 +1,4 @@
-# Hong Kong and US investing assistant — Dennis Kim
+# Build a Hong Kong and US stock research assistant with WorkBuddy and Futu MCP — Dennis Kim
 
 **Product:** WorkBuddy  
 **Developer task:** Investing assistant  

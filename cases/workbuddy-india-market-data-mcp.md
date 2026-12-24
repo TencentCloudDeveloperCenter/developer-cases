@@ -1,4 +1,4 @@
-# India market-data MCP — Hari
+# Connect WorkBuddy to a read-only MCP server for Indian stock market data — Hari
 
 **Product:** WorkBuddy  
 **Developer task:** MCP integration  

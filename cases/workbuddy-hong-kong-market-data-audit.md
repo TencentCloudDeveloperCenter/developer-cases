@@ -1,4 +1,4 @@
-# Hong Kong market-data audit and backtest — Joseph Chen
+# Audit Hong Kong market data and backtest with WorkBuddy and Futu MCP — Joseph Chen
 
 **Product:** WorkBuddy  
 **Developer task:** Data audit and backtest  

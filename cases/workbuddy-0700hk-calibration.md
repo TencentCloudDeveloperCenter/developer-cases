@@ -1,4 +1,4 @@
-# 0700.HK calibration — Yerzhan Panayev
+# Check adjusted and unadjusted 0700.HK prices for option pricing with WorkBuddy — Yerzhan Panayev
 
 **Product:** WorkBuddy  
 **Developer task:** Market-data checks  

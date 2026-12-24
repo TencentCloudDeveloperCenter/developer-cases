@@ -1,4 +1,4 @@
-# Quantitative MCP tools — Talha Gürler
+# Use four local MCP tools for stock research with WorkBuddy and Hy4 — Talha Gürler
 
 **Product:** WorkBuddy  
 **Developer task:** MCP integration  
