@@ -39,4 +39,4 @@ The original project remains the source for full instructions, code, data, and l
 
 ## Try WorkBuddy
 
-Explore [WorkBuddy on Tencent Cloud International](https://www.tencentcloud.com/act/pro/workbuddy?fromSource=intl.26045436.26045436.26045436&utm_medium=social&utm_id=intl.26045436.26045436.26045436). This Tencent Cloud link is maintained by the library, separately from the creators' projects.
+Explore [WorkBuddy on Tencent Cloud International](https://www.tencentcloud.com/act/pro/workbuddy?fromSource=intl.26046176.26046176.26046176&utm_medium=social&utm_id=intl.26046176.26046176.26046176). This Tencent Cloud link is maintained by the library, separately from the creators' projects.
