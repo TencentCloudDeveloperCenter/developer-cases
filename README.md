@@ -1,21 +1,35 @@
-# Developer case library
+# Tencent Cloud developer case library
 
-Builder projects and practical workflows using Tencent Cloud International products. Builders can submit their own cases, and the maintainer team can also write a case page that credits a creator and links to the original project. The creator may keep the project in their own repository.
+Explore projects built with Tencent Cloud International products. Each case links to the creator’s original work so you can inspect the setup, prompts or results and decide what to reuse.
 
-**Contribute a case:** Read [Contributing](CONTRIBUTING.md), copy the [case template](CASE_TEMPLATE.md), and open a pull request. You can also [suggest a project in an issue](https://github.com/TencentCloudDeveloperCenter/developer-cases/issues) so a maintainer can help prepare the page.
+## WorkBuddy examples by task
 
-## Browse cases
+### Connect tools with the Model Context Protocol (MCP)
 
-| Product | Developer task | Case | Creator | Entry type |
-| --- | --- | --- | --- | --- |
-| WorkBuddy | Equity research | [Micron stock research](cases/workbuddy-micron-stock-research.md) | MD Shaghaf | Team-curated |
-| WorkBuddy | Market-data checks | [0700.HK calibration](cases/workbuddy-0700hk-calibration.md) | Yerzhan Panayev | Team-curated |
-| WorkBuddy | Data audit and backtest | [Hong Kong market-data audit](cases/workbuddy-hong-kong-market-data-audit.md) | Joseph Chen | Team-curated |
-| WorkBuddy | MCP integration | [India market-data MCP](cases/workbuddy-india-market-data-mcp.md) | Hari | Team-curated |
-| WorkBuddy | Investing assistant | [Hong Kong and US investing assistant](cases/workbuddy-investing-assistant.md) | Dennis Kim | Team-curated |
-| WorkBuddy | MCP integration | [Quantitative MCP tools](cases/workbuddy-quant-mcp-tools.md) | Talha Gürler | Team-curated |
+| Task | What to look for | Creator |
+| --- | --- | --- |
+| [Connect WorkBuddy to an Indian stock market data server](cases/workbuddy-india-market-data-mcp.md) | Command and arguments for a read-only MCP server | Hari |
+| [Use local MCP tools for stock research](cases/workbuddy-quant-mcp-tools.md) | Four tool calls covering market regimes, stock snapshots, earnings and FIFO lots | Talha Gürler |
+| [Build an assistant for Hong Kong and US stocks](cases/workbuddy-investing-assistant.md) | How WorkBuddy, Futu MCP and Hy4 work together, with English and Korean guides | Dennis Kim |
+
+### Check market data and backtest a strategy
+
+| Task | What to look for | Creator |
+| --- | --- | --- |
+| [Audit Hong Kong market data before backtesting](cases/workbuddy-hong-kong-market-data-audit.md) | Timestamp gaps, time zones and a benchmark chart correction in a Futu MCP workflow | Joseph Chen |
+| [Compare adjusted and unadjusted 0700.HK prices](cases/workbuddy-0700hk-calibration.md) | How the choice of price series affects option pricing | Yerzhan Panayev |
+
+### Research a company
+
+| Task | What to look for | Creator |
+| --- | --- | --- |
+| [Research Micron and compare semiconductor companies](cases/workbuddy-micron-stock-research.md) | The author’s research question, WorkBuddy prompts and PDF report | MD Shaghaf |
 
 The six initial pages summarize public creator projects and link to the originals. They are not presented as direct submissions from their creators. Creator-reported results are labeled; maintainers have not independently rerun these workflows. Inclusion does not imply creator endorsement of Tencent Cloud or every product feature.
+
+## Contribute a case
+
+Read [Contributing](CONTRIBUTING.md), copy the [case template](CASE_TEMPLATE.md), and open a pull request. You can also [suggest a project in an issue](https://github.com/TencentCloudDeveloperCenter/developer-cases/issues) so a maintainer can help prepare the page.
 
 ## How this library works
 
@@ -23,6 +37,6 @@ A case explains a developer task, the project or workflow, what readers can insp
 
 The original project remains the source for full instructions, code, data, and licenses. A public project link does not by itself authorize copying its assets here. Financial-research cases describe workflows and are not investment advice.
 
-## Product link
+## Try WorkBuddy
 
 Explore [WorkBuddy on Tencent Cloud International](https://www.tencentcloud.com/act/pro/workbuddy?fromSource=intl.26045436.26045436.26045436&utm_medium=social&utm_id=intl.26045436.26045436.26045436). This Tencent Cloud link is maintained by the library, separately from the creators' projects.
