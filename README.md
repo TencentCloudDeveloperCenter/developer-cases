@@ -25,7 +25,13 @@ Explore projects built with Tencent Cloud International products. Each case link
 | --- | --- | --- |
 | [Research Micron and compare semiconductor companies](cases/workbuddy-micron-stock-research.md) | The author’s research question, WorkBuddy prompts and PDF report | MD Shaghaf |
 
-The six initial pages summarize public creator projects and link to the originals. They are not presented as direct submissions from their creators. Creator-reported results are labeled; maintainers have not independently rerun these workflows. Inclusion does not imply creator endorsement of Tencent Cloud or every product feature.
+### Automate team and webhook workflows
+
+| Task | What to look for | Creator |
+| --- | --- | --- |
+| [Triage HubSpot, Slack, and Zapier tickets and filter off-hours webhooks on Lighthouse](cases/workbuddy-ticket-triage-lighthouse.md) | Five-prompt WorkBuddy Connectors workflow plus a zero-dependency Python webhook filter with loopback self-test | Kair Wang (`@kairwang01`) |
+
+The six initial team-curated pages above summarize public creator projects and link to the originals; builder-submitted cases are labeled in their entry metadata. Creator-reported results are labeled; maintainers have not independently rerun these workflows. Inclusion does not imply creator endorsement of Tencent Cloud or every product feature.
 
 ## Contribute a case
 
