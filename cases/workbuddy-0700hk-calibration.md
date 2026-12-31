@@ -14,4 +14,4 @@ The linked original is the source for full instructions, code, data, and licensi
 
 ## Try WorkBuddy
 
-[Get WorkBuddy on Tencent Cloud International](https://www.tencentcloud.com/act/pro/workbuddy?fromSource=intl.26046170.26046170.26046170&utm_medium=social&utm_id=intl.26046170.26046170.26046170)
+[Get WorkBuddy](https://www.workbuddy.ai/?fromSource=intl.26222238.26222238.26222238&utm_medium=social&utm_id=intl.26222238.26222238.26222238)
