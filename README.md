@@ -30,7 +30,7 @@ Explore projects built with Tencent Cloud International products. Each case link
 | Task | What to look for | Creator |
 | --- | --- | --- |
 | [Triage HubSpot, Slack, and Zapier tickets and filter off-hours webhooks on Lighthouse](cases/workbuddy-ticket-triage-lighthouse.md) | Five-prompt WorkBuddy Connectors workflow plus a zero-dependency Python webhook filter with loopback self-test | Kair Wang (`@kairwang01`) |
-| [Catch missing fields before a report shows zero](cases/workbuddy-adapter-field-check.md) | A WorkBuddy example in Bahasa Indonesia with Python tests for missing, null and possibly renamed fields | Naza (`@nazaa-arch`) |
+| [Catch missing fields before a report shows zero](cases/workbuddy-adapter-field-check.md) | A WorkBuddy example in Bahasa Indonesia with Python tests for missing, null, invalid-type and possibly renamed fields | Naza (`@nazaa-arch`) |
 
 The six initial team-curated pages above summarize public creator projects and link to the originals; builder-submitted cases are labeled in their entry metadata. Creator-reported results are labeled; maintainers have not independently rerun these workflows. Inclusion does not imply creator endorsement of Tencent Cloud or every product feature.
 

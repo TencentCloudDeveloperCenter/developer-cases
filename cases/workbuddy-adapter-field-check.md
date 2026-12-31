@@ -55,8 +55,11 @@ class InvalidField(ValueError):
 
 def read_amount(row):
     if "nilai_pajak" not in row:
-        if "jumlah_pajak" in row:
-            raise InvalidField("Periksa kemungkinan perubahan nama kolom")
+        unexpected = sorted(k for k in row if k != "nilai_pajak")
+        if unexpected:
+            raise InvalidField(
+                f"Periksa kemungkinan perubahan nama kolom: {', '.join(unexpected)}"
+            )
         raise InvalidField("Kolom nilai_pajak tidak ditemukan")
     amount = row["nilai_pajak"]
     if amount is None:
@@ -80,8 +83,10 @@ class AdapterTest(unittest.TestCase):
         self.assertEqual(report(read_amount({"nilai_pajak": 0})), "0")
 
     def test_possible_rename(self):
-        with self.assertRaisesRegex(InvalidField, "perubahan nama"):
+        with self.assertRaisesRegex(InvalidField, "perubahan nama.*jumlah_pajak"):
             read_amount({"jumlah_pajak": 250000})
+        with self.assertRaisesRegex(InvalidField, "perubahan nama.*total_pajak"):
+            read_amount({"total_pajak": 250000})
 
     def test_null(self):
         with self.assertRaisesRegex(InvalidField, "null"):
@@ -109,10 +114,10 @@ if __name__ == "__main__":
 
 Saat saya mencoba contoh awal, WorkBuddy menjelaskan dalam bahasa Indonesia mengapa laporan menampilkan angka 0. Tabel yang dihasilkannya membantu saya membedakan kolom yang hilang dari nilai nol yang sah. Saya juga ingin langsung mencoba pengujian yang bisa membedakan nilai null, kolom yang hilang, dan kemungkinan perubahan nama kolom. Dari situ muncul contoh Python di atas.
 
-Enam pengujian awal dijalankan secara lokal oleh tim Tencent Cloud dan lulus; pengujian ketujuh (`test_invalid_type`) ditambahkan dan seluruh tujuh pengujian lulus secara lokal. Jika `None` langsung masuk ke laporan, hasilnya adalah “Perlu ditinjau”.
+Enam pengujian awal dijalankan secara lokal oleh tim Tencent Cloud dan lulus; pengujian ketujuh (`test_invalid_type`) serta deteksi kolom asing yang lebih umum ditambahkan oleh Naza dan seluruh tujuh pengujian lulus secara lokal. Jika `None` langsung masuk ke laporan, hasilnya adalah “Perlu ditinjau”.
 
-Adanya `jumlah_pajak` hanya memberi petunjuk bahwa nama kolom mungkin berubah. Konfirmasikan maknanya dengan pemilik skema sebelum mengubah pemetaan. Contoh ini menggunakan data fiktif dan tidak terhubung ke Coretax. Nama kolom dalam simulasi ini tidak mewakili skema resmi Coretax.
+Adanya kolom asing seperti `jumlah_pajak` hanya memberi petunjuk bahwa nama kolom mungkin berubah. Konfirmasikan maknanya dengan pemilik skema sebelum mengubah pemetaan. Contoh ini menggunakan data fiktif dan tidak terhubung ke Coretax. Nama kolom dalam simulasi ini tidak mewakili skema resmi Coretax.
 
 ## Credit and reuse
 
-Naza ([@nazaa-arch](https://github.com/nazaa-arch)) menguji contoh awal di WorkBuddy dan mengusulkan pemeriksaan di adaptor serta di laporan. [Proyek adaptor Naza](https://github.com/nazaa-arch/indonesian-opencli-site-adapters) menjadi inspirasi untuk simulasi ini. Tim Tencent Cloud menulis kode pengujian ini untuk dipublikasikan bersama studi kasus ini dan dicoba secara lokal dengan data fiktif. Kode ini dijalankan secara terpisah dari proyek adaptor Naza.
+Naza ([@nazaa-arch](https://github.com/nazaa-arch)) menguji contoh awal di WorkBuddy dan mengusulkan pemeriksaan di adaptor serta di laporan. [Proyek adaptor Naza](https://github.com/nazaa-arch/indonesian-opencli-site-adapters) (yang dirancang dengan prinsip zero-PII tanpa menyimpan data pajak asli) menjadi inspirasi untuk simulasi ini. Tim Tencent Cloud menulis kode pengujian ini untuk dipublikasikan bersama studi kasus ini dan dicoba secara lokal dengan data fiktif. Kode ini dijalankan secara terpisah dari proyek adaptor Naza.
